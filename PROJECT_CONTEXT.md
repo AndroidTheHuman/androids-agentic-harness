@@ -7,7 +7,8 @@ What exists in this repo now, one fact per line. Sessions don't append here dire
 - Package C is done in its own repo, `C:\Users\xande\token-ledger` (a working name): brief 001 closed 2026-11-10 at `e5b817b`. `docs/C_KICKOFF.md` holds its question, its kickoff prompt and the adoption timing fixed before the run.
 - token-ledger's side of the release is done: its brief 002 closed at `909fef6` and the repo is public at `github.com/AndroidTheHuman/androids-agent-token-ledger` (HTTP 200, 2026-11-11). Its README's first paragraph links this repo as `github.com/AndroidTheHuman/androids-agentic-harness`, which resolves since this repo went public.
 - This repo's side of the release is done: brief `docs/archive/2026-11/E_RELEASE.md`, release commit `de4600b`; the repo is public at `github.com/AndroidTheHuman/androids-agentic-harness` (HTTP 200, 2026-11-11).
-- Next: the response to the owner's `meta/` review (begun with the README, 2026-11-11), at least one session; package D is deferred (`docs/PLAN.md` → "Revision 2026-11-10", "Revision 2026-11-11").
+- The README answers the owner's two `meta/` reviews (`bfc7767`); their triage is in `evidence/OUTSIDE_REVIEW.md`.
+- Next: the owner's choice of another `meta/` review, the case study's third-person rewrite, or package D (deferred; `docs/PLAN.md` → "Revision 2026-11-10", "Revision 2026-11-11").
 - The game repo is at commit `636f378` and clean; `evidence/NUMBERS.md` is measured from that commit.
 - The remote is `origin` (`https://github.com/AndroidTheHuman/androids-agentic-harness.git`); `main` tracks it. Pushes need the owner's go-ahead.
 
@@ -19,7 +20,7 @@ What exists in this repo now, one fact per line. Sessions don't append here dire
 | B | The kit: templates, skills, tools, examples, the kit's own CLAUDE.md | done 2026-11-08 (`1f0b3a3`) |
 | C | A research project built live from scratch with the kit; times the lite-tier adoption | done 2026-11-10 in `token-ledger` (`e5b817b`); kickoff `4dc0840` |
 | D | Rule trials: a rules registry with metrics and a `retro` command | deferred by the owner until after the public release (2026-11-10) |
-| E | Presentation, led by the owner | this repo's public release done 2026-11-11 (`de4600b`); the case study and the `meta/` response remain |
+| E | Presentation, led by the owner | this repo's public release done 2026-11-11 (`de4600b`); the README's `meta/` response done (`bfc7767`); the case study remains |
 
 ## The kit
 
@@ -47,7 +48,8 @@ What exists in this repo now, one fact per line. Sessions don't append here dire
 - `evidence/OUTSIDE_REVIEW.md` records run H1 (Codex, read-only): 64 claims checked, 8 items returned, all triaged and acted on.
 - Outside item 5's two worked examples are `examples/05-worked-examples.md`.
 - Package C's research question is the plan's draft, kept unchanged by the owner on 2026-11-09 (`docs/C_KICKOFF.md` → The question).
-- `evidence/OUTSIDE_REVIEW.md` records run H2 (Codex, read-only, 2026-11-11) on the public text: 7 items, 4 confirmed and fixed, 1 objection accepted, 2 declined. The volume objection waits for the owner's `meta/` review.
+- `evidence/OUTSIDE_REVIEW.md` records run H2 (Codex, read-only, 2026-11-11) on the public text: 7 items, 4 confirmed and fixed, 1 objection accepted, 2 declined. Its item 1, the volume objection, was settled after the owner's first `meta/` review: the game's figures moved to the README's second paragraph.
+- `evidence/OUTSIDE_REVIEW.md` records run H3 (Codex, read-only, 2026-11-11) on the README's new text: 8 items, 7 confirmed, 1 objection accepted in part.
 - The lite-tier adoption, timed 2026-11-10 by `node --no-warnings evidence/adoption-time.mjs "C:/Users/xande/token-ledger"`: session `22d76ec3`, 1.4 min wall clock, 12 model calls, 18 tool calls, peak 72k, $0.64; bar met, exit 0. That session had read `docs/C_KICKOFF.md` first, so it knew it was timed (its friction item 8); the owner's permission-prompt count wasn't recorded.
 - token-ledger's "built with the kit" record is its `docs/research/FINDINGS.md` → "How this was built".
 - `evidence/NUMBERS.md` uses the game's list prices re-priced at the kit's rates (`evidence/reprice.mjs` → `game-repriced.json`: 42 rows, $265.76 → $188.42).

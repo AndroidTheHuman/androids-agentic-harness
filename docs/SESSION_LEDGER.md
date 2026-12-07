@@ -35,10 +35,16 @@ wrong model's rates).
 
 | Start | Session | Model | Prompts | Calls | Work | Waited | Peak ctx | Re-read | Agents | Out (think) | Cost | Commits | $/commit | Lines + | Flags |
 |---|---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|---|
-| 2026-11-11 22:31 | meta\readme-review2 | opus-5.5 xhigh | 1 | 17 | 4m | 0m | 105k | 1.3M | 0 | 23k (14k) | $1.32 | 0 | — | — |  |
-| 2026-11-11 20:02 | Proceed with session | opus-5.5 xhigh | 1 | 47 | 18m | 3m | 196k | 5.8M | 2 (0.1M, ≤45k) | 83k (49k) | $4.34 | 0 | — | — |  |
-| 2026-11-11 18:32 | E_RELEASE.md brief approval | opus-5.5 xhigh | 4 | 68 | 16m | 4m | 196k | 8.6M | 0 | 81k (40k) | $4.67 | 2 | $2.33 | — | 2 commits, 8 gates |
-| 2026-11-11 18:04 | Making androids-agent-token-ledger public | opus-5.5 xhigh | 2 | 43 | 17m | 3m | 207k | 5M | 0 | 99k (63k) | $4.42 | 1 | $4.42 | — |  |
+| 2026-12-07 22:21 | G001 dungeon crawler project | opus-5.5 xhigh | 1 | 45 | 19m | 2m | 208k | 9.7M | 2 (4.3M, ≤159k) | 103k (57k) | $7.39 | 0 | — | — |  |
+| 2026-12-03 18:06 | Personal Japanese learning tool | opus-5.5 xhigh | 3 | 14 | 6m | 0m | 87k | 0.9M | 0 | 33k (22k) | $1.29 | 0 | — | — |  |
+| 2026-11-27 17:22 | Godot 2D surveillance AI prototype | opus-5.5 xhigh | 2 | 13 | 7m | 0m | 108k | 1M | 0 | 43k (30k) | $1.71 | 0 | — | 216 |  |
+| 2026-11-14 02:46 | Holographic foil photo effect | opus-5.5 xhigh | 2 | 14 | 6m | 0m | 110k | 1.2M | 0 | 31k (20k) | $1.51 | 0 | — | 124 |  |
+| 2026-11-13 19:25 | Stranger review for Codex | opus-5.5 xhigh | 1 | 7 | 2m | 0m | 78k | 0.4M | 0 | 9k (5k) | $0.66 | 0 | — | — |  |
+| 2026-11-12 15:02 | Resume editing tool options | opus-5.5 xhigh | 2 | 52 | 19m | 4m | 198k | 6.7M | 0 | 93k (58k) | $4.57 | 1 | $4.57 | 600 | 11 big reads |
+| 2026-11-11 22:31 | meta\readme-review2 | opus-5.5 xhigh | 2 | 29 | 7m | 1m | 122k | 2.6M | 0 | 38k (21k) | $2.02 | 1 | $2.02 | 91 |  |
+| 2026-11-11 20:02 | Proceed with session | opus-5.5 xhigh | 1 | 47 | 18m | 3m | 196k | 5.8M | 2 (0.1M, ≤45k) | 83k (49k) | $4.34 | 0 | — | 294 |  |
+| 2026-11-11 18:32 | E_RELEASE.md brief approval | opus-5.5 xhigh | 4 | 68 | 16m | 4m | 196k | 8.6M | 0 | 81k (40k) | $4.67 | 2 | $2.33 | 369 | 2 commits, 8 gates |
+| 2026-11-11 18:04 | Making androids-agent-token-ledger public | opus-5.5 xhigh | 2 | 43 | 17m | 3m | 207k | 5M | 0 | 99k (63k) | $4.42 | 1 | $4.42 | 561 |  |
 | 2026-11-11 16:03 | Token ledger repo handoff | opus-5.5 xhigh | 1 | 6 | 2m | 0m | 66k | 0.3M | 0 | 8k (6k) | $0.53 | 0 | — | — |  |
 | 2026-11-10 17:21 | Token ledger brief 1 review | opus-5.5 xhigh | 3 | 67 | 19m | 2m | 223k | 10.2M | 0 | 106k (59k) | $5.72 | 1 | $5.72 | — |  |
 | 2026-11-10 16:04 | Agentic harness architecture and reliability audit | fable-5.2 high | 2 | 22 | 14m | 1m | 257k | 3.4M | 0 | 72k (38k) | $0.00 | 0 | — | — | context 257k, unpriced fable-5.2 |
