@@ -51,3 +51,33 @@ No flags.
 ## Proposed PROJECT_CONTEXT.md changes
 - Now, new line after the README line: "- G001, a Godot game project, adopted the kit's lite tier on 2026-12-07 in `C:\Users\xande\G001` (`e659984`). It is the kit's first adopter that isn't Node: its gate wraps Godot's headless tests in `npm run check`, and its ledger runs from this clone with `--project`."
 - Now, replaces "- The game repo is at commit `636f378` and clean; `evidence/NUMBERS.md` is measured from that commit." with "- `evidence/NUMBERS.md` is measured from the game repo's commit `636f378`. The game repo has moved on (`a8f735c` on 2026-12-07)."
+
+---
+
+# Addendum — 2026-12-09 · `investigative-inquiry` skill ported from G001 · Opus 5.5
+
+Made by a subagent of a G001 session on 2026-12-09, after the owner answered "Yes, copy it to the kit" there. Its cost is in G001's ledger, not this repo's. The handoff above is unmerged and unchanged.
+
+## Files changed
+| File | Change | Type |
+|---|---|---|
+| `skills/investigative-inquiry/SKILL.md` | New: G001's skill @ `6e08d37`, generalized; "The capability" (the owner's specification) verbatim | docs |
+| `README.md`, `CLAUDE.md`, `templates/CLAUDE.md` | The skill named in the `skills/` row, a full-tier row, and a skills-table row in each `CLAUDE.md` | docs |
+| `docs/IDEAS.md` | `outside-review` with `codex exec --ephemeral` | docs |
+
+## Verification status
+**Status**: VERIFIED. `npm run check` → 32/32 in 5 files, typecheck clean (run after this section was written). "The capability" and the frontmatter compared byte for byte with G001's file: identical. `grep -n G001` on the skill → the port header and examples labelled G001. **Risk**: Low.
+
+## Judgment calls
+- **Header placement:** an HTML comment after the title, as the kit's other skills do, worded `Ported from … Changes:` (owner rule 4).
+- **Description:** unchanged; it names no G001 document.
+- **Kept, generalized, dropped:** G001's lessons stay as labelled examples; its paths, commands and decision rows became slots or generic statements; its owner's choice to commit returns stays only as the default.
+- **`templates/CLAUDE.lite.md`:** not listed; it names only the two core skills.
+
+[PROPOSED — not yet confirmed]
+## Proposed changelog line
+- 2026-12-09: `skills/investigative-inquiry` ported from G001 (`.claude/skills/investigative-inquiry/SKILL.md` @ `6e08d37`, `<this commit>`) at the owner's word: the owner's specification verbatim, G001's operating detail generalized into slots with its lessons as labelled examples; listed in the README, `CLAUDE.md` and `templates/CLAUDE.md`; `docs/IDEAS.md` parks `codex exec --ephemeral` for `outside-review`.
+
+## Proposed PROJECT_CONTEXT.md changes
+- The kit, replaces "- `skills/` holds session-handoff, brief-spec, preflight-check, outside-review, design-critique and typed-playtest; this repo's sessions read them by path." with "- `skills/` holds session-handoff, brief-spec, preflight-check, outside-review, design-critique, typed-playtest and investigative-inquiry; this repo's sessions read them by path."
+- The kit, new line: "- `skills/investigative-inquiry` is ported from G001 @ `6e08d37` (2026-12-09); its "The capability" section is the owner's specification, kept verbatim."

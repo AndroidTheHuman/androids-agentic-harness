@@ -76,6 +76,7 @@ Every model call re-reads the whole context, so a session costs roughly calls ×
 | `design-critique` | Diagnosis only: what is broken or weak in the output, backed by samples |
 | `typed-playtest` | A playtest brief: persona sub-agents, fixed-format logs a tool checks, a findings register |
 | `outside-review` | Codex or Gemini, read-only: a cold read of a brief or part, a commit review, a second answer |
+| `investigative-inquiry` | A consequential uncertainty blocks a decision: judge its worth, commission evidence from sub-agents in a disposable clone, check returns, keep what was learned |
 
 ## Commands (the active brief may add more; keep this table current)
 

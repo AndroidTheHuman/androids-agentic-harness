@@ -64,6 +64,7 @@ Every model call re-reads the whole context, so a session costs roughly calls ×
 | `preflight-check` | Before a change to shared code that other parts read (the ledger's row shape, the budget test) |
 | `design-critique` | Diagnosis only: what is broken or weak in an output, with evidence |
 | `typed-playtest` | Persona sub-agents with fixed-format logs; a pattern, adapted per project |
+| `investigative-inquiry` | A consequential uncertainty blocks a decision: judge its worth, commission sub-agents, check returns before believing them |
 
 ## Commands
 

@@ -107,7 +107,7 @@ Needs Node ≥ 22.18. `npm install`, then `npm run check` runs the typecheck and
 | Folder | Contents |
 |---|---|
 | `templates/` | `CLAUDE.lite.md` and `CLAUDE.md` (full); `PROJECT_CONTEXT.md`; `IDEAS.md`; `MODEL_CHOICE.md` with the trial protocol; `AGENTS.md` for outside agents; `KICKOFF_PROMPT.md` and `REFERENCE.md` (bootstrapping by reference); `briefs/` with one template per kind of work: plan, implementation, research, playtest, design |
-| `skills/` | `session-handoff`, `brief-spec`, `preflight-check`, `outside-review`, `design-critique`, `typed-playtest`; copy them to `.claude/skills/` |
+| `skills/` | `session-handoff`, `brief-spec`, `preflight-check`, `outside-review`, `design-critique`, `typed-playtest`, `investigative-inquiry`; copy them to `.claude/skills/` |
 | `tools/` | `sessions.ts` and `sessionMeasures.ts` (the cost ledger and its prompt hook), `hook.settings.json` (the hook snippet), `docMoves.ts` (proves a doc move cut nothing) |
 | `tests/` | The ported ledger and doc-moves tests; `docs.test.ts`, the start-read budget test, as a template whose settings name this repo's own documents; `kit.test.ts`, which keeps the kit's cross-references honest |
 
@@ -140,6 +140,7 @@ What you get: the same start for every session, briefs that leave a fresh sessio
 | `skills/outside-review` and `templates/AGENTS.md` | One model family's blind spots. Read-only runs from another provider; every item triaged |
 | Brief kinds (`templates/briefs/`) | Treating all work as coding. Plans, research (tool, corpus, metrics, hand codes with an agreement score), playtests and design each have their own deliverable and acceptance rule |
 | `skills/typed-playtest`, `skills/design-critique` | Judging output by impression alone. Blind persona sub-agents (player types) write fixed-format logs a tool checks; findings are ranked by reach. A structured inspection, not a stand-in for real users |
+| `skills/investigative-inquiry` | A consequential decision resting on evidence that doesn't establish it, or investigation that grows without a reason. A session judges whether an uncertainty is worth its cost, commissions sub-agents that probe in a disposable clone, checks each return against its raw logs before believing it, and keeps observations apart from candidate principles |
 | `templates/KICKOFF_PROMPT.md` and `templates/REFERENCE.md` | A new project starting cold, or re-solving what an earlier one solved. Bootstrapping by reference: the new project's first session reads frozen, read-only copies of an earlier project's files under a port rule, instead of starting from blank templates, and a first prompt makes it read the docs and stop with a plan and its doubts |
 
 The full tier has a cost the source project measured: 1.61 lines of Markdown per line of source, and brief drafting at 19% of spend. Small changes paid the full ceremony: "procedural saturation", a description in the [decision log](evidence/DECISIONS.md) (row 13), not a metric. Add pieces when a failure they prevent has happened or would be expensive, not all at once.
