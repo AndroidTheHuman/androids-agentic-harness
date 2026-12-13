@@ -108,7 +108,7 @@ Needs Node ≥ 22.18. `npm install`, then `npm run check` runs the typecheck and
 |---|---|
 | `templates/` | `CLAUDE.lite.md` and `CLAUDE.md` (full); `PROJECT_CONTEXT.md`; `IDEAS.md`; `MODEL_CHOICE.md` with the trial protocol; `AGENTS.md` for outside agents; `KICKOFF_PROMPT.md` and `REFERENCE.md` (bootstrapping by reference); `briefs/` with one template per kind of work: plan, implementation, research, playtest, design |
 | `skills/` | `session-handoff`, `brief-spec`, `preflight-check`, `outside-review`, `design-critique`, `typed-playtest`, `investigative-inquiry`; copy them to `.claude/skills/` |
-| `tools/` | `sessions.ts` and `sessionMeasures.ts` (the cost ledger and its prompt hook), `hook.settings.json` (the hook snippet), `docMoves.ts` (proves a doc move cut nothing) |
+| `tools/` | `sessions.ts` and `sessionMeasures.ts` (the cost ledger and its prompt hook), `hook.settings.json` (the hook snippet), `docMoves.ts` (proves a doc move cut nothing), `machineLoad.mjs` (what else uses the machine's CPU, so a gate run beside another project's session can say so; copied byte for byte, with `machineLoad.d.mts` for TypeScript) |
 | `tests/` | The ported ledger and doc-moves tests; `docs.test.ts`, the start-read budget test, as a template whose settings name this repo's own documents; `kit.test.ts`, which keeps the kit's cross-references honest |
 
 Every ported file starts with `Ported from Infinity Autobattler <path> @ 636f378. Changes: …`.

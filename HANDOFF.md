@@ -81,3 +81,30 @@ Made by a subagent of a G001 session on 2026-12-09, after the owner answered "Ye
 ## Proposed PROJECT_CONTEXT.md changes
 - The kit, replaces "- `skills/` holds session-handoff, brief-spec, preflight-check, outside-review, design-critique and typed-playtest; this repo's sessions read them by path." with "- `skills/` holds session-handoff, brief-spec, preflight-check, outside-review, design-critique, typed-playtest and investigative-inquiry; this repo's sessions read them by path."
 - The kit, new line: "- `skills/investigative-inquiry` is ported from G001 @ `6e08d37` (2026-12-09); its "The capability" section is the owner's specification, kept verbatim."
+
+---
+
+# Addendum — 2026-12-14 · `tools/machineLoad.mjs` from G001 · Opus 5.5
+
+Made by a G001 session on 2026-12-14, after the owner approved "written once in the kit and adopted by both" (G001 and the game repo) there: "yes, build it once part C commits". Its cost is in G001's ledger. The handoff and addendum above are unmerged and unchanged.
+
+## Files changed
+| File | Change | Type |
+|---|---|---|
+| `tools/machineLoad.mjs` | New: the canonical copy of G001's `tools/machine_load.mjs` (G001 `e65e1f4`, DIRECTION D92), byte-identical: samples every process's CPU for about a second outside the caller's own tree; busy from 3 cores | tool |
+| `tools/machineLoad.d.mts`, `tests/machineLoad.test.ts` | New: its types for TypeScript callers; 5 tests of the own tree, the window, the threshold, the command lines and the report | tool, test |
+| `README.md` | The `tools/` row names it | docs |
+
+## Verification status
+**Status**: VERIFIED. `npm run check` → typecheck clean, 37/37 in 6 files. SHA-256 of this `tools/machineLoad.mjs` and G001's copy match (`e80d44f4b68b05bd…`). The PowerShell side was run in G001: quiet 1.6 of 12 cores; beside an 11-thread burner, busy at 6–7 cores, the burner named. **Risk**: Low.
+
+## Judgment calls
+- **No port header:** owner rule 4 covers a file taken from another project. This file is the kit's own, written for both projects at once, and every copy stays byte-identical, so its header names the kit as canonical instead.
+- **Plain `.mjs` with a `.d.mts`, not `.ts`:** G001's tools are plain Node, and importing `.ts` there would need type stripping and print its warning on every gate.
+
+[PROPOSED — not yet confirmed]
+## Proposed changelog line
+- 2026-12-14: `tools/machineLoad.mjs` from G001 (`e65e1f4`, `<this commit>`) at the owner's word: what else uses the machine's CPU, so a gate beside another project's session can say so; `machineLoad.d.mts` and 5 tests; listed in the README.
+
+## Proposed PROJECT_CONTEXT.md changes
+- The kit, new line: "- `tools/machineLoad.mjs` (2026-12-14, from G001's D92) samples the machine's other CPU load outside the caller's process tree; projects copy it byte for byte (G001 `tools/machine_load.mjs`), with `machineLoad.d.mts` for TypeScript."
